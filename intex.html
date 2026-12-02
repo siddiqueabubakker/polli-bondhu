@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>পল্লী বন্ধু – পল্লী ফার্মেসি</title>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f5f8f7;--cd:#fff;--tx:#13231f;--mu:#5b6e69;--pr:#0f766e;--pd:#0b5a54;--bd:#e0e8e5;--soft:#e6f3f1;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0d1514;--cd:#15201e;--tx:#e8f1ef;--mu:#9bb0aa;--pr:#2bb3a6;--pd:#1f8f85;--bd:#243431;--soft:#1a2b29}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0d1514;--cd:#15201e;--tx:#e8f1ef;--mu:#9bb0aa;--pr:#2bb3a6;--pd:#1f8f85;--bd:#243431;--soft:#1a2b29}
+*{box-sizing:border-box;margin:0}
+html{scroll-padding-top:70px}
+body{background:var(--bg);color:var(--tx);font:16px/1.6 "Hind Siliguri",system-ui,sans-serif}
+button{font:inherit;cursor:pointer;border:0;color:inherit;background:none}
+:focus-visible{outline:2px solid var(--pr);outline-offset:2px}
+.wrap{max-width:1120px;margin:auto;padding:0 20px}
+.btn{background:var(--pr);color:#fff;padding:9px 18px;border-radius:8px;font-weight:500}
+.btn.o{background:none;border:1.5px solid var(--pr);color:var(--pr)}
+.btn.w{background:#25a244}
+header{position:sticky;top:0;z-index:20;background:var(--cd);border-bottom:1px solid var(--bd);padding-top:env(safe-area-inset-top,0px)}
+.nav{display:flex;align-items:center;gap:14px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;line-height:1.1}
+.logo small{display:block;font-weight:400;font-size:12px;color:var(--mu)}
+.links{display:flex;gap:2px;margin-left:auto}
+.links button{padding:6px 10px;border-radius:6px;color:var(--mu);font-size:15px}
+.links button:hover{background:var(--soft);color:var(--pr)}
+#bg{display:none;font-size:22px}
+section{padding:64px 0}
+h2{font-size:28px;margin-bottom:6px}
+.sub{color:var(--mu);margin-bottom:28px}
+.hero{padding:48px 0 24px;background:linear-gradient(180deg,var(--soft),var(--bg))}
+.hg{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+.hero h1{font-size:44px;line-height:1.15;margin-bottom:12px}
+.hero p{color:var(--mu);margin-bottom:20px;max-width:46ch}
+.sb{display:flex;background:var(--cd);border:1px solid var(--bd);border-radius:10px;overflow:hidden;margin-bottom:18px}
+.sb input{flex:1;border:0;padding:12px 14px;font:inherit;background:none;color:var(--tx);min-width:0}
+.sb button{background:var(--pr);color:#fff;padding:0 18px}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.stage{perspective:1000px;height:300px;overflow:hidden}
+.ring{position:relative;width:170px;height:220px;margin:40px auto 0;transform-style:preserve-3d;transition:transform 1s}
+.ring div{position:absolute;inset:0;transform:rotateY(calc(var(--i)*72deg)) translateZ(230px);background:var(--cd);border:1px solid var(--bd);border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;font-weight:700;box-shadow:0 6px 18px rgba(15,118,110,.15)}
+.ring span{font-size:56px}
+.feat{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.card{background:var(--cd);border:1px solid var(--bd);border-radius:12px;padding:22px}
+.feat .card b{display:block;color:var(--pr)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.steps .card{text-align:center}
+.ic{width:56px;height:56px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font-size:26px;margin:0 auto 12px}
+.pg{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:24px}
+.pi{height:120px;border-radius:10px;background:var(--soft);display:grid;place-items:center;font-size:48px;margin-bottom:12px}
+.old{text-decoration:line-through;color:var(--mu);margin-right:8px}
+.new{color:var(--pr);font-weight:700;font-size:20px}
+.tag{display:inline-block;background:var(--pr);color:#fff;font-size:12px;padding:1px 8px;border-radius:99px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.offer{background:var(--pr);color:#fff;border-radius:14px;padding:32px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.offer .btn{background:#fff;color:var(--pd)}
+.note{background:var(--soft);border-left:4px solid var(--pr);padding:12px 16px;border-radius:6px;margin-top:16px}
+input.f,textarea.f{width:100%;padding:10px 12px;border:1px solid var(--bd);border-radius:8px;background:var(--cd);color:var(--tx);font:inherit;margin-bottom:12px}
+footer{background:var(--cd);border-top:1px solid var(--bd);padding:24px 0;color:var(--mu);text-align:center}
+dialog{border:1px solid var(--bd);border-radius:14px;padding:26px;width:min(360px,92vw);background:var(--cd);color:var(--tx);margin:auto}
+dialog::backdrop{background:rgba(0,0,0,.5)}
+.cbar{display:none;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:25;background:var(--cd);border:1px solid var(--bd);border-radius:12px;padding:10px 16px;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+/* admin */
+#admin{display:none;min-height:100vh}
+.sd{position:fixed;inset:0 auto 0 0;width:230px;background:var(--cd);border-right:1px solid var(--bd);padding:calc(20px + env(safe-area-inset-top,0px)) 14px;z-index:30;transition:transform .25s}
+.sd .logo{margin-bottom:26px}
+.sd a{display:block;width:100%;text-align:left;padding:10px 14px;border-radius:8px;color:var(--mu);margin-bottom:4px}
+.sd a.on,.sd a:hover{background:var(--soft);color:var(--pr)}
+.am{margin-left:230px}
+.main[hidden]{display:none}
+.main h2{margin:0}
+.tb{display:flex;align-items:center;gap:14px;height:64px;padding:0 28px;background:var(--cd);border-bottom:1px solid var(--bd);position:sticky;top:0;z-index:10}
+.tb input{flex:1;max-width:340px;padding:8px 14px;border:1px solid var(--bd);border-radius:99px;background:var(--bg);color:var(--tx);font:inherit}
+.av{width:36px;height:36px;border-radius:50%;background:var(--pr);color:#fff;display:grid;place-items:center;font-weight:700}
+.main{padding:32px 28px;display:grid;gap:32px}
+.sg{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.sg b{font-size:26px;display:block}
+.sg span{color:var(--mu);font-size:14px}
+.ag{display:grid;grid-template-columns:2fr 1fr;gap:32px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--bd)}
+th{color:var(--mu);font-weight:500}
+.bd{padding:2px 10px;border-radius:99px;font-size:13px;font-weight:500}
+.Pending{background:#fef3c7;color:#92400e}.Delivered{background:#d1fae5;color:#065f46}.Cancelled{background:#fee2e2;color:#991b1b}
+.lw{margin-bottom:16px}
+.lw i{display:block;height:6px;border-radius:9px;background:var(--bd);margin-top:6px;overflow:hidden}
+.lw i u{display:block;height:100%;background:var(--pr)}
+.sc{overflow-x:auto}
+svg text{fill:var(--mu);font-size:12px}
+@media(max-width:860px){
+.links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--cd);padding:10px;border-bottom:1px solid var(--bd)}
+.links.open{display:flex}
+#bg{display:block;margin-left:auto}
+.nav>.btn{display:none}
+.hg,.two,.ag{grid-template-columns:1fr}
+.feat,.steps,.sg{grid-template-columns:1fr 1fr}
+.hero h1{font-size:34px}
+.ring div{transform:rotateY(calc(var(--i)*72deg)) translateZ(170px)}
+.sd{transform:translateX(-100%)}.sd.open{transform:none}
+.am{margin-left:0}.tb{padding:0 16px}.main{padding:24px 16px}
+}
+@media(max-width:520px){.feat,.steps,.sg{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.ring,.sd{transition:none}}
+</style>
+</head>
+<body>
+<div id="site">
+<header><div class="wrap nav">
+<div class="logo"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#0f766e"/><path d="M20 8v24M8 20h24" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M27 9c5 1 7 5 6 9-4 0-7-3-6-9z" fill="#a7f3d0"/></svg><div>পল্লী বন্ধু<small>পল্লী ফার্মেসি</small></div></div>
+<nav class="links" id="lk"><button data-go="home">Home</button><button data-go="request">Request</button><button data-go="offer">Special Offer</button><button data-go="review">Review</button><button data-go="about">About Us</button><button data-go="order">Order</button><button data-go="contact">Contact</button><button data-go="complain">Complain</button></nav>
+<button class="btn o" onclick="lg.showModal()">Login</button>
+<button id="bg" aria-label="Menu" onclick="lk.classList.toggle('open')">☰</button>
+</div></header>
+
+<div class="hero" id="home"><div class="wrap hg">
+<div><h1>গ্রামের মানুষের বিশ্বস্ত ফার্মেসি, এখন অনলাইনে</h1>
+<p>Premium quality medicines, delivered to your doorstep in rural Bangladesh. Online pharmacy open 24/7.</p>
+<div class="sb"><input id="q" oninput="show()" placeholder="Search medicine, e.g. Napa" aria-label="Search medicine"><button onclick="show();document.getElementById('pg').scrollIntoView({behavior:'smooth'})">Search</button></div>
+<div class="row"><a class="btn w" href="https://wa.me/8800194376220" style="text-decoration:none">WhatsApp Order</a><button class="btn o" data-go="request">Upload Prescription</button></div></div>
+<div class="stage"><div class="ring" id="ring"><div style="--i:0"><span>💊</span>Medicine</div><div style="--i:1"><span>🧴</span>Healthcare</div><div style="--i:2"><span>🍼</span>Baby Care</div><div style="--i:3"><span>🌿</span>Natural Health</div><div style="--i:4"><span>🩺</span>Devices</div></div></div>
+</div></div>
+
+<section style="padding-top:24px"><div class="wrap feat">
+<div class="card"><b>24/7 Service</b>Order any time, day or night.</div>
+<div class="card"><b>100% Authentic</b>Verified medicines only.</div>
+<div class="card"><b>Since 2026</b>Serving Faridpur villages.</div>
+<div class="card"><b>Quick &amp; Safe</b>Hassle-free ordering.</div>
+</div></section>
+
+<section id="request"><div class="wrap"><h2>Order with Prescription</h2><p class="sub">Upload your prescription and our certified pharmacists will prepare your medicines.</p>
+<div class="steps">
+<div class="card"><div class="ic">⬆️</div><b>Upload</b><p>Upload prescription</p></div>
+<div class="card"><div class="ic">🔍</div><b>Review</b><p>Our pharmacists verify</p></div>
+<div class="card"><div class="ic">✅</div><b>Confirm</b><p>We prepare your order</p></div>
+<div class="card"><div class="ic">🚚</div><b>Deliver</b><p>Get it at your doorstep</p></div></div>
+<div class="row" style="margin-top:24px;align-items:center"><label class="btn" style="cursor:pointer">Choose prescription<input type="file" accept="image/*,.pdf" hidden onchange="document.getElementById('rn').textContent=this.files[0]?this.files[0].name:''"></label><span id="rn" style="color:var(--mu)"></span><a class="btn w" style="text-decoration:none" target="_blank" href="https://wa.me/8800194376220?text=Hello%2C%20I%20want%20to%20send%20a%20prescription">Send via WhatsApp</a></div></div></section>
+
+<section style="padding-top:0"><div class="wrap"><h2>Products</h2><p class="sub">Prices in BDT. Previous price crossed out. Sample data.</p><div class="pg" id="pg"></div></div></section>
+
+<section id="offer" style="padding-top:0"><div class="wrap"><div class="offer"><div><h2>Special offer</h2><p>Free delivery on orders above ৳500 this month.</p></div><a class="btn" href="https://wa.me/8800194376220" style="text-decoration:none">Order now</a></div></div></section>
+
+<section id="review"><div class="wrap"><h2>Review</h2><p class="sub">What our customers say. Sample reviews.</p>
+<div class="feat" style="grid-template-columns:repeat(3,1fr)">
+<div class="card">“Medicine arrived the same day. Very trustworthy.”<br><b>Rahim, Alfadanga</b></div>
+<div class="card">“Uploading the prescription was easy.”<br><b>Salma, Kamargram</b></div>
+<div class="card">“Fair prices and good support.”<br><b>Karim, Faridpur</b></div></div></div></section>
+
+<section id="about" style="padding-top:0"><div class="wrap two"><div><h2>About Us</h2><p>পল্লী বন্ধু (পল্লী ফার্মেসি) is an online pharmacy for the rural people of Bangladesh. Our certified pharmacists verify every prescription and supply only authentic medicines, 24 hours a day.</p>
+<div class="note">Notice: on Dec 01, 2026, amendments to the Natural Health Products Regulations came into effect. Ingredient disclosure on labels follows the updated formatting requirements.</div></div>
+<div class="card"><b>Our promise</b><p>Premium quality, comfortable and safe service, and good communication support.</p></div></div></section>
+
+<section id="order" style="padding-top:0"><div class="wrap two">
+<div id="contact"><h2>Order &amp; Contact</h2>
+<p>📍 Gopalpur Bazar, Alfadanga, Kamargram, Faridpur</p>
+<p>📞 019243764227</p><p>💬 WhatsApp: +88 0019437622</p><p>✉️ pollibondhu@gmail.com</p></div>
+<div class="card" id="complain"><h2 style="font-size:22px">Complain</h2><input class="f" id="cn" placeholder="Your name"><input class="f" placeholder="Phone number"><textarea class="f" rows="3" placeholder="Describe the problem"></textarea><button class="btn" onclick="alert('Complaint sent. We will call you back.')">Send complaint</button></div>
+</div></section>
+
+<footer><div class="wrap">© 2026 পল্লী বন্ধু – পল্লী ফার্মেসি · <button data-go="admin" style="color:var(--pr)" onclick="location.hash='admin'">Admin</button></div></footer>
+<div id="cb" class="cbar"><b id="cc"></b><span class="row"><button class="btn o" onclick="C={};cart()">Clear</button><a class="btn w" id="cw" target="_blank" style="text-decoration:none">Order on WhatsApp</a></span></div>
+<dialog id="lg"><h2 style="font-size:22px">Login</h2><p class="sub" style="margin-bottom:12px">Sign in to upload prescriptions and track orders.</p><input class="f" placeholder="Phone or email"><input class="f" type="password" placeholder="Password"><div class="row"><button class="btn" onclick="lg.close()">Login</button><button class="btn o" onclick="lg.close()">Cancel</button></div></dialog>
+</div>
+
+<div id="admin">
+<aside class="sd" id="sd"><div class="logo"><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#0f766e"/><path d="M20 8v24M8 20h24" stroke="#fff" stroke-width="6" stroke-linecap="round"/></svg><div>পল্লী বন্ধু<small>Admin</small></div></div>
+<a href="#admin" class="on" data-v="dash">📊 Dashboard</a><a href="#admin" data-v="orders">🧾 Orders</a><a href="#admin" data-v="products">💊 Products</a><a href="#admin" data-v="customers">👥 Customers</a><a href="#admin" data-v="settings">⚙️ Settings</a><a href="#home" style="margin-top:20px">← View website</a></aside>
+<div class="am"><div class="tb"><button id="mb" aria-label="Menu" style="font-size:22px;display:none">☰</button><input placeholder="Search orders, products…" aria-label="Search"><span style="margin-left:auto"></span><button id="th" aria-label="Dark mode">🌙</button><button aria-label="Notifications">🔔</button><div class="av">S</div><b>Siddique</b></div>
+<div class="main" id="v-dash">
+<div class="sg"><div class="card"><span>Today’s sales</span><b>৳48,250</b></div><div class="card"><span>Total orders</span><b>1,284</b></div><div class="card"><span>New customers</span><b>36</b></div><div class="card"><span>Pending orders</span><b>18</b></div></div>
+<div class="ag"><div class="card"><b>Weekly orders and sales</b><div id="ch"></div></div>
+<div class="card"><b style="display:block;margin-bottom:16px">Low stock</b><div id="ls"></div></div></div>
+<div class="card sc"><b style="display:block;margin-bottom:8px">Recent orders</b><table><thead><tr><th>Order</th><th>Customer</th><th>Amount</th><th>Status</th></tr></thead><tbody id="ot"></tbody></table></div>
+</div>
+<div class="main" id="v-orders" hidden></div><div class="main" id="v-products" hidden></div><div class="main" id="v-customers" hidden></div><div class="main" id="v-settings" hidden></div>
+</div></div>
+
+<script>
+var $=function(s){return document.querySelector(s)};
+var P=[["💊","Napa 500mg (10 tabs)",30,27],["🧴","Savlon Antiseptic 100ml",95,85],["🍼","Baby Cerelac 400g",480,440],["🌿","Honey, pure 250g",320,290],["🩺","Digital thermometer",250,199],["💊","Seclo 20mg (14 caps)",98,90]];
+function show(){var q=$("#q").value.toLowerCase(),h="";P.forEach(function(p,i){if(p[1].toLowerCase().indexOf(q)<0)return;h+='<div class="card"><div class="pi">'+p[0]+'</div><b>'+p[1]+'</b><p class="sub" style="margin:0">Verified, sealed and authentic.</p><span class="tag">'+Math.round((p[2]-p[3])/p[2]*100)+'% off</span><div><span class="old">৳'+p[2]+'</span><span class="new">৳'+p[3]+'</span></div><button class="btn" style="margin-top:10px;width:100%" onclick="add('+i+')">Add to order</button></div>'});$("#pg").innerHTML=h||'<p class="sub">No medicine found. Request it on WhatsApp.</p>'}show();
+var C={};function add(i){C[i]=(C[i]||0)+1;cart()}
+function cart(){var t=0,c=0,m="Hello পল্লী বন্ধু, I want to order:\n";for(var k in C){t+=P[k][3]*C[k];c+=C[k];m+=C[k]+" x "+P[k][1]+"\n"}m+="Total: "+t+" BDT";$("#cb").style.display=c?"flex":"none";$("#cc").textContent=c+" items · ৳"+t;$("#cw").href="https://wa.me/8800194376220?text="+encodeURIComponent(m)}
+var n=0;setInterval(function(){n++;$("#ring").style.transform="rotateY("+(-n*72)+"deg)"},2800);
+document.addEventListener("click",function(e){var g=e.target.closest("[data-go]");if(!g)return;var id=g.dataset.go;if(id==="admin")return;if(location.hash==="#admin")location.hash="home";var t=document.getElementById(id);if(t)t.scrollIntoView({behavior:"smooth"});$("#lk").classList.remove("open")});
+var O=[["#1042","Rahim Uddin","৳1,240","Delivered"],["#1043","Salma Begum","৳860","Pending"],["#1044","Karim Mia","৳2,150","Delivered"],["#1045","Nasrin Akter","৳430","Cancelled"],["#1046","Jamal Hossain","৳1,780","Pending"]];
+$("#ot").innerHTML=O.map(function(o){return '<tr><td>'+o[0]+'</td><td>'+o[1]+'</td><td>'+o[2]+'</td><td><span class="bd '+o[3]+'">'+o[3]+'</span></td></tr>'}).join("");
+var L=[["Napa 500mg",12],["Seclo 20mg",20],["Saline 500ml",8],["ORS sachet",30]];
+$("#ls").innerHTML=L.map(function(l){return '<div class="lw">'+l[0]+' <span style="float:right;color:var(--mu)">'+l[1]+' left</span><i><u style="width:'+l[1]*2+'%"></u></i></div>'}).join("");
+var D=["Sat","Sun","Mon","Tue","Wed","Thu","Fri"],V=[62,48,75,58,90,70,84],s='<svg viewBox="0 0 420 220" width="100%" role="img" aria-label="Weekly orders">';
+V.forEach(function(v,i){var x=20+i*58,h=v*1.7;s+='<rect x="'+x+'" y="'+(190-h)+'" width="34" height="'+h+'" rx="5" fill="var(--pr)" opacity="'+(i==4?1:.55)+'"/><text x="'+(x+17)+'" y="210" text-anchor="middle">'+D[i]+'</text><text x="'+(x+17)+'" y="'+(184-h)+'" text-anchor="middle">'+v+'</text>'});
+$("#ch").innerHTML=s+"</svg>";
+var OD=[["#1048","Rahim Uddin","2 Dec","Napa, Seclo","৳1,240","Delivered"],["#1047","Salma Begum","2 Dec","Saline, ORS","৳860","Pending"],["#1046","Jamal Hossain","2 Dec","Baby Cerelac","৳1,780","Pending"],["#1045","Nasrin Akter","1 Dec","Thermometer","৳430","Cancelled"],["#1044","Karim Mia","1 Dec","Savlon, Honey","৳2,150","Delivered"],["#1043","Hasina Khatun","1 Dec","Napa x3","৳270","Delivered"],["#1042","Abdul Malek","30 Nov","Seclo, ORS","৳540","Delivered"],["#1041","Rina Parvin","30 Nov","Prescription order","৳1,320","Pending"]];
+var PR=[["Napa 500mg",30,27,12],["Seclo 20mg",98,90,20],["Saline 500ml",65,60,8],["ORS sachet",10,8,30],["Savlon 100ml",95,85,45],["Honey 250g",320,290,0],["Baby Cerelac 400g",480,440,14+40],["Digital thermometer",250,199,60]];
+var CU=[["Rahim Uddin","01712-000011","Alfadanga",14,"Nov 2026"],["Salma Begum","01812-000022","Kamargram",9,"Nov 2026"],["Karim Mia","01912-000033","Faridpur",7,"Dec 2026"],["Nasrin Akter","01612-000044","Alfadanga",3,"Dec 2026"],["Jamal Hossain","01512-000055","Gopalpur",5,"Dec 2026"]];
+function tb(h,r){return '<div class="card sc"><table><thead><tr><th>'+h.join('</th><th>')+'</th></tr></thead><tbody>'+r.join('')+'</tbody></table></div>'}
+function td(a){return '<tr><td>'+a.join('</td><td>')+'</td></tr>'}
+function ord(f){var c=["All","Pending","Delivered","Cancelled"].map(function(s){return '<button class="btn'+(s==f?'':' o')+'" onclick="ord(\''+s+'\')">'+s+'</button>'}).join("");$("#v-orders").innerHTML='<h2>Orders</h2><div class="row">'+c+'</div>'+tb(["Order","Customer","Date","Items","Amount","Status"],OD.filter(function(o){return f=="All"||o[5]==f}).map(function(o){o=o.slice();o[5]='<span class="bd '+o[5]+'">'+o[5]+'</span>';return td(o)}))}
+ord("All");
+$("#v-products").innerHTML='<h2>Products</h2>'+tb(["Product","Previous price","Price","Stock","Status"],PR.map(function(p){var s=p[3]==0?["Cancelled","Out of stock"]:p[3]<=30?["Pending","Low"]:["Delivered","In stock"];return td([p[0],'<s style="color:var(--mu)">৳'+p[1]+'</s>','৳'+p[2],p[3],'<span class="bd '+s[0]+'">'+s[1]+'</span>'])}));
+$("#v-customers").innerHTML='<h2>Customers</h2>'+tb(["Name","Phone","Area","Orders","Joined"],CU.map(td));
+$("#v-settings").innerHTML='<h2>Settings</h2><div class="card" style="max-width:520px"><label>Shop name</label><input class="f" value="পল্লী বন্ধু – পল্লী ফার্মেসি"><label>Phone</label><input class="f" value="019243764227"><label>WhatsApp</label><input class="f" value="+88 0019437622"><label>Email</label><input class="f" value="pollibondhu@gmail.com"><label>Address</label><input class="f" value="Gopalpur Bazar, Alfadanga, Kamargram, Faridpur"><button class="btn" onclick="alert(\'Saved (demo)\')">Save changes</button></div>';
+function vw(v){["dash","orders","products","customers","settings"].forEach(function(k){$("#v-"+k).hidden=k!=v});document.querySelectorAll(".sd a[data-v]").forEach(function(a){a.classList.toggle("on",a.dataset.v==v)});$("#sd").classList.remove("open");scrollTo(0,0)}
+document.querySelectorAll(".sd a[data-v]").forEach(function(a){a.onclick=function(e){e.preventDefault();vw(a.dataset.v)}});
+function route(){var a=location.hash==="#admin";$("#admin").style.display=a?"block":"none";$("#site").style.display=a?"none":"block";$("#sd").classList.remove("open");if(!a)window.scrollTo(0,0)}
+addEventListener("hashchange",route);route();
+$("#mb").onclick=function(){$("#sd").classList.toggle("open")};
+var mq=matchMedia("(max-width:860px)");function mbv(){$("#mb").style.display=mq.matches?"block":"none"}mbv();mq.onchange=mbv;
+$("#th").onclick=function(){var r=document.documentElement,d=r.dataset.theme?r.dataset.theme==="dark":matchMedia("(prefers-color-scheme:dark)").matches;r.dataset.theme=d?"light":"dark";this.textContent=d?"🌙":"☀️"};
+</script>
+</body>
+</html>
